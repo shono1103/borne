@@ -1,0 +1,38 @@
+keyboard = "boards/ev5.toml"
+
+[[test]]
+name = "shift_across_halves"
+steps = [
+  { press = [2, 0] },
+  { tap = { pos = [0, 6], duration = 50 } },
+  { release = [2, 0] },
+]
+expect = [["LShift"], ["LShift", "Y"], ["LShift"], []]
+
+[[test]]
+name = "left_thumb_numbers_then_base"
+steps = [
+  { press = [3, 4] },
+  { tap = { pos = [0, 7], duration = 50 } },
+  { release = [3, 4] },
+  { tap = { pos = [0, 7], duration = 50 } },
+]
+expect = [["Kc7"], [], ["U"], []]
+
+[[test]]
+name = "right_thumb_functions_then_base"
+steps = [
+  { press = [3, 7] },
+  { tap = { pos = [0, 0], duration = 50 } },
+  { release = [3, 7] },
+  { tap = { pos = [0, 0], duration = 50 } },
+]
+expect = [["F1"], [], ["Tab"], []]
+
+[[test]]
+name = "inner_thumbs_are_space_and_enter"
+steps = [
+  { tap = { pos = [3, 5], duration = 50 } },
+  { tap = { pos = [3, 6], duration = 50 } },
+]
+expect = [["Space"], [], ["Enter"], []]

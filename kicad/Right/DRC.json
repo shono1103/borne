@@ -1,0 +1,195 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T08:45:55+0900",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "Keyboard.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A7 [/Inner USB-C/PORT_DM] of J2 on B.Cu",
+                    "pos": {
+                        "x": 16.217502,
+                        "y": 43.75
+                    },
+                    "uuid": "48244868-22c7-4f17-be09-3281f1464044"
+                },
+                {
+                    "description": "Pad B7 [/Inner USB-C/PORT_DM] of J2 on B.Cu",
+                    "pos": {
+                        "x": 16.217502,
+                        "y": 44.75
+                    },
+                    "uuid": "d0fbbcef-f25b-4011-9ba5-d3db2064c777"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Inner USB-C/PORT_DM] of R5 on B.Cu",
+                    "pos": {
+                        "x": 18.175,
+                        "y": 51.5
+                    },
+                    "uuid": "ee4011a5-4265-43d2-b0a5-6d1b097a3133"
+                },
+                {
+                    "description": "Pad 2 [/Inner USB-C/PORT_DM] of D1 on B.Cu",
+                    "pos": {
+                        "x": 19.615,
+                        "y": 48.5
+                    },
+                    "uuid": "64c81ab1-26b6-40c1-a7bb-a7f9042e402e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/Inner USB-C/PORT_DM] of D1 on B.Cu",
+                    "pos": {
+                        "x": 19.615,
+                        "y": 48.5
+                    },
+                    "uuid": "64c81ab1-26b6-40c1-a7bb-a7f9042e402e"
+                },
+                {
+                    "description": "Pad B7 [/Inner USB-C/PORT_DM] of J2 on B.Cu",
+                    "pos": {
+                        "x": 16.217502,
+                        "y": 44.75
+                    },
+                    "uuid": "d0fbbcef-f25b-4011-9ba5-d3db2064c777"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B6 [/Inner USB-C/PORT_DP] of J2 on B.Cu",
+                    "pos": {
+                        "x": 16.217502,
+                        "y": 43.25
+                    },
+                    "uuid": "6996314a-616b-495b-84d0-25a125416589"
+                },
+                {
+                    "description": "Pad A6 [/Inner USB-C/PORT_DP] of J2 on B.Cu",
+                    "pos": {
+                        "x": 16.217502,
+                        "y": 44.25
+                    },
+                    "uuid": "a909d008-524b-4842-a4a2-1201631a5f0b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Inner USB-C/PORT_DP] of R6 on B.Cu",
+                    "pos": {
+                        "x": 18.175,
+                        "y": 53.1
+                    },
+                    "uuid": "f9cf246c-e42d-4f23-8b19-e23b6eabfff5"
+                },
+                {
+                    "description": "Pad 1 [/Inner USB-C/PORT_DP] of D1 on B.Cu",
+                    "pos": {
+                        "x": 19.615,
+                        "y": 49.0
+                    },
+                    "uuid": "93b034b2-a2d6-4131-bbe6-fe2099c56435"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Inner USB-C/PORT_DP] of D1 on B.Cu",
+                    "pos": {
+                        "x": 19.615,
+                        "y": 49.0
+                    },
+                    "uuid": "93b034b2-a2d6-4131-bbe6-fe2099c56435"
+                },
+                {
+                    "description": "Pad A6 [/Inner USB-C/PORT_DP] of J2 on B.Cu",
+                    "pos": {
+                        "x": 16.217502,
+                        "y": 44.25
+                    },
+                    "uuid": "a909d008-524b-4842-a4a2-1201631a5f0b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 34 [USB_DM] of U1 on B.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 57.75
+                    },
+                    "uuid": "da69c69b-2267-4b33-a187-769686e49678"
+                },
+                {
+                    "description": "Pad 2 [USB_DM] of R5 on B.Cu",
+                    "pos": {
+                        "x": 19.825,
+                        "y": 51.5
+                    },
+                    "uuid": "b814dfad-077e-4efc-89ea-b2ba8a5dd729"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 35 [USB_DP] of U1 on B.Cu",
+                    "pos": {
+                        "x": 17.85,
+                        "y": 57.75
+                    },
+                    "uuid": "7cf131a9-7247-423d-9af3-760e5638dcad"
+                },
+                {
+                    "description": "Pad 2 [USB_DP] of R6 on B.Cu",
+                    "pos": {
+                        "x": 19.825,
+                        "y": 53.1
+                    },
+                    "uuid": "22e937ae-edb8-4312-bc10-01051491c7bf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

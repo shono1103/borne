@@ -1,0 +1,1245 @@
+(kicad_sch
+(version 20250114)
+(generator eeschema)
+(generator_version "9.0")
+(uuid ad6c0faf-1a12-4f79-b4f6-037ac20c9932)
+(paper "A4")
+(title_block (title "Single AA boost and battery switch") (rev "EV5"))
+(lib_symbols (symbol "Device:Battery_Cell"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "BT"
+			(at 2.54 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 1.524 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 1.524 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "battery cell"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Battery_Cell_0_1"
+			(rectangle
+				(start -2.286 1.778)
+				(end 2.286 1.524)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.524 1.016)
+				(end 1.524 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.778) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 3.048) (xy 1.778 3.048)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.556) (xy 1.27 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Battery_Cell_1_1"
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:L"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at -1.27 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L"
+			(at 1.905 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "L_0_1"
+			(arc
+				(start 0 2.54)
+				(mid 0.6323 1.905)
+				(end 0 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 1.27)
+				(mid 0.6323 0.635)
+				(end 0 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 0.6323 -0.635)
+				(end 0 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -1.27)
+				(mid 0.6323 -1.905)
+				(end 0 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Regulator_Switching:MCP1640x-xCHY"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -7.62 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP1640x-xCHY"
+			(at 0 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 1.27 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20002234D.pdf"
+			(at 0 12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Synchronous Boost Regulator, Adjustable Output 2.0V-5.5V, PWM/PFM True Disconnect, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Step-Up Boost DC-DC Regulator Adjustable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MCP1640x-xCHY_0_1"
+			(rectangle
+				(start -7.62 7.62)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "MCP1640x-xCHY_1_1"
+			(pin power_in line
+				(at -10.16 5.08 0)
+				(length 2.54)
+				(name "V_{IN}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "V_{OUT}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "V_{FB}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "power:GND"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "power:PWR_FLAG"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Switch:SW_SPDT"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_SPDT_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 0.254) (xy 1.651 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 -2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_SPDT_1_1"
+			(rectangle
+				(start -3.175 3.81)
+				(end 3.175 -3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "Device:Battery_Cell") (at 35.56 105.41 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 32b8db6a-eea8-4ad0-a69b-8eddcf1b88fe)(property "Reference" "BT1" (at 41.91 102.87 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "SN3-1PC / AA" (at 41.91 105.41 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "kbd:SN3-1PC" (at 41.91 105.41 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "BT1") (unit 1)))))
+(symbol (lib_id "Device:C") (at 86.36 106.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 70889bc3-b00e-42d8-b040-059e8f432959)(property "Reference" "C1" (at 92.71 104.14 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "4.7u X7R" (at 92.71 106.68 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 92.71 106.68 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "C1") (unit 1)))))
+(symbol (lib_id "Device:L") (at 167.64 63.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid de108a51-2dac-42ea-b5c5-7adebf5d6b66)(property "Reference" "L1" (at 173.99 60.96 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "XAL4030-472MEC" (at 173.99 63.5 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4030-XXX" (at 173.99 63.5 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "L1") (unit 1)))))
+(symbol (lib_id "Regulator_Switching:MCP1640x-xCHY") (at 137.16 87.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 28182c25-6125-4850-8e4f-c7155345fb70)(property "Reference" "U3" (at 120.65 102.87 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "MCP1640T-I/CHY" (at 120.65 105.41 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 120.65 87.63 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "U3") (unit 1)))))
+(symbol (lib_id "Device:C") (at 231.14 106.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 38d269f3-4c64-4685-b3bc-8cf43d832ec8)(property "Reference" "C2" (at 237.49 104.14 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "10u X7R" (at 237.49 106.68 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 237.49 106.68 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "C2") (unit 1)))))
+(symbol (lib_id "Device:R") (at 199.39 95.25 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 212d328f-adbb-4c4b-abc5-7ef08937f7bd)(property "Reference" "R1" (at 205.74 92.71 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "976k 1%" (at 205.74 95.25 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 205.74 95.25 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "R1") (unit 1)))))
+(symbol (lib_id "Device:R") (at 199.39 118.11 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid df8ba3e4-a05d-4520-bdfa-4c6f5bb31685)(property "Reference" "R2" (at 205.74 115.57 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "562k 1%" (at 205.74 118.11 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 205.74 118.11 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "R2") (unit 1)))))
+(wire (pts (xy 35.56 100.33) (xy 35.56 82.55)) (stroke (width 0) (type default)) (uuid b2d3e6de-b6bb-4734-bbcf-3abb02447624))
+(wire (pts (xy 35.56 82.55) (xy 63.5 82.55)) (stroke (width 0) (type default)) (uuid 96874b39-af66-4570-93a8-08a2172528d9))
+(wire (pts (xy 63.5 82.55) (xy 86.36 82.55)) (stroke (width 0) (type default)) (uuid aa39798c-404a-44a1-add6-05826569e4b3))
+(wire (pts (xy 86.36 82.55) (xy 106.68 82.55)) (stroke (width 0) (type default)) (uuid 665df4d8-1e38-4d9e-a7a4-6f594aaaee5b))
+(wire (pts (xy 106.68 82.55) (xy 127.0 82.55)) (stroke (width 0) (type default)) (uuid 7f510e21-d3d9-4710-b3b8-0814eaef6537))
+(wire (pts (xy 63.5 82.55) (xy 63.5 73.66)) (stroke (width 0) (type default)) (uuid 175a8217-7899-4655-b67e-25841af656e6))
+(global_label "AA_RAW" (shape passive) (at 63.5 73.66 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid 68a10b99-10a0-464f-a9f4-d5e996a62079))
+(junction (at 63.5 82.55) (diameter 0) (color 0 0 0 0) (uuid ac598b26-e43d-4ffc-b0ea-59e4487ffeee))
+(wire (pts (xy 86.36 82.55) (xy 86.36 102.87)) (stroke (width 0) (type default)) (uuid b56f301f-2fb8-4b61-a6f6-3ca069e32997))
+(wire (pts (xy 86.36 110.49) (xy 86.36 132.08)) (stroke (width 0) (type default)) (uuid eddf53ff-7ada-41ee-a177-dde9b0aff9ea))
+(symbol (lib_id "power:GND") (at 86.36 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a1b2a48c-109f-4e16-868f-8ffd35cbe26d)(property "Reference" "#PWR081" (at 86.36 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "GND" (at 86.36 134.62 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 86.36 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#PWR081") (unit 1)))))
+(wire (pts (xy 35.56 107.95) (xy 35.56 127.0)) (stroke (width 0) (type default)) (uuid ed3ed6e3-f3f7-4f5c-83dc-c03e047470a0))
+(wire (pts (xy 35.56 127.0) (xy 35.56 132.08)) (stroke (width 0) (type default)) (uuid 6f42d059-0ef1-4a00-bb84-5fd3818c95d5))
+(symbol (lib_id "power:GND") (at 35.56 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 567690a1-d1b7-4670-900c-68edaed54d99)(property "Reference" "#PWR082" (at 35.56 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "GND" (at 35.56 134.62 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 35.56 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#PWR082") (unit 1)))))
+(wire (pts (xy 35.56 127.0) (xy 24.13 127.0)) (stroke (width 0) (type default)) (uuid 5917d72c-48b1-4662-be00-113b86fe5d35))
+(symbol (lib_id "power:PWR_FLAG") (at 24.13 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid de61ae49-335c-443c-a3ef-0e30b8c7bea8)(property "Reference" "#FLG081" (at 24.13 127.0 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 24.13 129.54 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 24.13 127.0 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#FLG081") (unit 1)))))
+(junction (at 35.56 127.0) (diameter 0) (color 0 0 0 0) (uuid 7fd04319-f874-497d-8279-24ef4eed141d))
+(wire (pts (xy 106.68 82.55) (xy 106.68 55.88)) (stroke (width 0) (type default)) (uuid 150c7168-afd4-4dd8-97a9-0522a31847cb))
+(wire (pts (xy 106.68 55.88) (xy 167.64 55.88)) (stroke (width 0) (type default)) (uuid f34208bc-1b0f-4549-80ff-9c6a1f1d269e))
+(wire (pts (xy 167.64 55.88) (xy 167.64 59.69)) (stroke (width 0) (type default)) (uuid 5d5bef75-982b-481d-8927-59438c37f85b))
+(wire (pts (xy 167.64 67.31) (xy 167.64 82.55)) (stroke (width 0) (type default)) (uuid c97395c7-ce51-4864-b5b4-dfd06443033b))
+(wire (pts (xy 167.64 82.55) (xy 147.32 82.55)) (stroke (width 0) (type default)) (uuid f6b3e94e-3905-4522-ba6d-fc4cdd32b87e))
+(wire (pts (xy 127.0 87.63) (xy 116.84 87.63)) (stroke (width 0) (type default)) (uuid c690cfaf-e8ac-4d34-bf6f-b4a42ab00e07))
+(wire (pts (xy 116.84 87.63) (xy 116.84 100.33)) (stroke (width 0) (type default)) (uuid 7cca0372-9095-4bf9-9e24-dc824713bcdc))
+(global_label "BOOST_EN" (shape passive) (at 116.84 100.33 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid b2b8e805-b1cd-4699-a311-735c70aacde1))
+(symbol (lib_id "power:PWR_FLAG") (at 86.36 82.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 056bc9fa-8ab2-43d4-bb56-6aed031f38e8)(property "Reference" "#FLG082" (at 86.36 82.55 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "PWR_FLAG" (at 86.36 85.09 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 86.36 82.55 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#FLG082") (unit 1)))))
+(junction (at 86.36 82.55) (diameter 0) (color 0 0 0 0) (uuid f174a22e-6d72-4d6f-921c-e3e17e94b85d))
+(junction (at 106.68 82.55) (diameter 0) (color 0 0 0 0) (uuid 9fe5c899-25b1-45f6-a010-a8d9fe18003f))
+(wire (pts (xy 137.16 95.25) (xy 137.16 99.06)) (stroke (width 0) (type default)) (uuid d008a51a-702b-436e-9ac1-9e4cecf45a35))
+(symbol (lib_id "power:GND") (at 137.16 99.06 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 00205c36-e9e8-4881-a7dd-59c2890843c0)(property "Reference" "#PWR083" (at 137.16 99.06 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "GND" (at 137.16 101.6 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 137.16 99.06 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#PWR083") (unit 1)))))
+(wire (pts (xy 147.32 85.09) (xy 199.39 85.09)) (stroke (width 0) (type default)) (uuid d1187ac1-9d89-4302-b61a-fdf1de41ec35))
+(wire (pts (xy 199.39 85.09) (xy 231.14 85.09)) (stroke (width 0) (type default)) (uuid bf9fb4cf-990a-4838-8a72-46b592304671))
+(wire (pts (xy 231.14 85.09) (xy 248.92 85.09)) (stroke (width 0) (type default)) (uuid 292300b7-c761-46d7-97db-11dc7dca6503))
+(global_label "AA_3V3" (shape passive) (at 248.92 85.09 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid bb04803d-f324-4894-8a65-62adf2e91575))
+(wire (pts (xy 199.39 85.09) (xy 199.39 91.44)) (stroke (width 0) (type default)) (uuid bd7459b7-7e08-4bec-ae1d-a4e47790108c))
+(wire (pts (xy 199.39 99.06) (xy 199.39 106.68)) (stroke (width 0) (type default)) (uuid 3d99f692-bbbf-41e3-b088-8700fc90b9a6))
+(wire (pts (xy 199.39 106.68) (xy 199.39 114.3)) (stroke (width 0) (type default)) (uuid de994b0b-42e1-4c7e-89a8-6857eda01902))
+(wire (pts (xy 147.32 90.17) (xy 181.61 90.17)) (stroke (width 0) (type default)) (uuid 4371f6fa-717a-4bfb-b08a-a44de24401ed))
+(wire (pts (xy 181.61 90.17) (xy 181.61 106.68)) (stroke (width 0) (type default)) (uuid 9af0467c-52fb-4069-a3d6-303e9b555f75))
+(wire (pts (xy 181.61 106.68) (xy 199.39 106.68)) (stroke (width 0) (type default)) (uuid d712e965-7568-4f1e-b0a8-8bc736377d2c))
+(wire (pts (xy 199.39 121.92) (xy 199.39 132.08)) (stroke (width 0) (type default)) (uuid 6ca2a43d-c334-4526-a581-65863318b976))
+(symbol (lib_id "power:GND") (at 199.39 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 20a841e5-d524-44a2-bcf5-3b5d5255b03c)(property "Reference" "#PWR084" (at 199.39 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "GND" (at 199.39 134.62 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 199.39 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#PWR084") (unit 1)))))
+(wire (pts (xy 231.14 85.09) (xy 231.14 102.87)) (stroke (width 0) (type default)) (uuid e6ad3962-84f0-4848-a0da-172782a2b25a))
+(wire (pts (xy 231.14 110.49) (xy 231.14 132.08)) (stroke (width 0) (type default)) (uuid 0ead453a-0a48-4c7b-af64-5ddb2ecb0dab))
+(symbol (lib_id "power:GND") (at 231.14 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 71e1b2b9-90f7-49fd-a89b-c5e10694e745)(property "Reference" "#PWR085" (at 231.14 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "GND" (at 231.14 134.62 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 231.14 132.08 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#PWR085") (unit 1)))))
+(junction (at 199.39 85.09) (diameter 0) (color 0 0 0 0) (uuid bfe65824-c996-4abf-9f3e-2d74409c0938))
+(junction (at 231.14 85.09) (diameter 0) (color 0 0 0 0) (uuid f95416c2-db7f-4d21-8bbe-dd71adcbd719))
+(junction (at 199.39 106.68) (diameter 0) (color 0 0 0 0) (uuid 6cb82784-d73d-4f2f-bac8-94e9e6923ae2))
+(text "Single AA supply" (at 19.05 24.13 0) (effects (font (size 2.55 2.55)) (justify left bottom)) (uuid b5203d0f-a48f-41ac-9515-18d5bed6a070))
+(text "SW23 enables battery operation. Open contact: R9 pulls EN low. USB remains available." (at 19.05 33.02 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid 6e103f2b-3c70-48ef-ab9f-8d8631bebc63))
+(text "L1: Coilcraft XAL4030-472MEC. Place L1, CIN and COUT close to U3. Route feedback away from SW." (at 19.05 181.61 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid 692a16f1-91e5-497e-afb0-e23db1ca1f6a))
+(text "Design input: 0.9 to 1.7 V alkaline cell. Output: 3.3 V nominal. No charging path from USB." (at 19.05 189.23 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid 58342760-e59f-43b0-b795-6095958c8718))
+(symbol (lib_id "Switch:SW_SPDT") (at 109.22 153.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 3837d0c4-83cb-4c3a-819e-02fb8c7ce44d)(property "Reference" "SW23" (at 99.06 143.51 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "PCM12SMTR" (at 99.06 146.05 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "kbd:SW_SPDT_PCM12_Corne" (at 99.06 153.67 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "SW23") (unit 1)))))
+(wire (pts (xy 104.14 153.67) (xy 91.44 153.67)) (stroke (width 0) (type default)) (uuid 9f777689-6d59-4761-9700-498b9e40eed6))
+(wire (pts (xy 91.44 153.67) (xy 91.44 146.05)) (stroke (width 0) (type default)) (uuid 713bd801-6cf3-42d6-91c0-87a003047898))
+(global_label "BOOST_EN" (shape passive) (at 91.44 146.05 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid ca66362c-2edd-4079-add5-aaf05eebefd3))
+(wire (pts (xy 114.3 151.13) (xy 125.73 151.13)) (stroke (width 0) (type default)) (uuid 936d14b3-3206-4c18-b5f1-b7bcf736f234))
+(global_label "AA_RAW" (shape passive) (at 125.73 151.13 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid c8313092-9630-4fc2-9239-3fa68d5526fa))
+(no_connect (at 114.3 156.21) (uuid 62101375-078d-4ab9-87d3-5e36ea40cabe))
+(symbol (lib_id "Device:R") (at 69.85 156.21 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 651eda83-9644-44e4-8c91-ba7f5c8fac89)(property "Reference" "R9" (at 76.2 153.67 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Value" "1M 1%" (at 76.2 156.21 0) (effects (font (size 1.12 1.12)) (justify left) ))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 76.2 156.21 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "R9") (unit 1)))))
+(wire (pts (xy 69.85 152.4) (xy 69.85 146.05)) (stroke (width 0) (type default)) (uuid 0596c45f-b6d2-4259-b2b8-9ad1a12faec1))
+(global_label "BOOST_EN" (shape passive) (at 69.85 146.05 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid 4cbd155c-0256-4f52-bb4f-cca0d22c0649))
+(wire (pts (xy 69.85 160.02) (xy 69.85 166.37)) (stroke (width 0) (type default)) (uuid d7c58cac-5e07-453a-8ae0-12e4bba109c9))
+(symbol (lib_id "power:GND") (at 69.85 166.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 06a37621-a185-489b-b717-e0ef27b6353a)(property "Reference" "#PWR086" (at 69.85 166.37 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Value" "GND" (at 69.85 168.91 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(property "Footprint" "" (at 69.85 166.37 0) (effects (font (size 1.12 1.12)) (justify left) (hide yes)))(instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/f379b8cf-7f5a-4ab0-afa1-491568fd8457" (reference "#PWR086") (unit 1))))))
