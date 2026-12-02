@@ -61,6 +61,8 @@ SW23は基板端にかかる操作レバーのシルク図形を省略し、実�
 
 ## 資料
 
+部品別のメーカー資料とPDFの一括取得方法は [部品資料一覧](../assets/README.md) を参照。
+
 - Nordicのカスタム基板書き込み https://nrfconnectdocs.nordicsemi.com/ncs/latest/nrf/app_dev/device_guides/custom/programming_custom_board.html
 - SEGGERのVTref https://kb.segger.com/VTref
 - GCT USB4105 推奨ランド図 https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf
