@@ -1,0 +1,33 @@
+name: KiCad
+on:
+  push:
+    paths:
+      - 'kicad/**'
+      - 'firmware/switch_map.csv'
+      - '.github/workflows/kicad.yml'
+  pull_request:
+    paths:
+      - 'kicad/**'
+      - 'firmware/switch_map.csv'
+      - '.github/workflows/kicad.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  design-checks:
+    runs-on: ubuntu-24.04
+    container: debian:13-slim
+    steps:
+      - name: Install KiCad 9 and standard libraries
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git kicad=9.0.2+dfsg-1 kicad-symbols=9.0.2-1 kicad-footprints=9.0.2-1
+      - uses: actions/checkout@v4
+      - name: Check both board projects
+        run: /usr/bin/python3 kicad/tools/check-design.py kicad-reports
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kicad-reports
+          path: kicad-reports/
+          if-no-files-found: warn
