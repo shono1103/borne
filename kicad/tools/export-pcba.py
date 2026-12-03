@@ -3,6 +3,7 @@
 
 import argparse
 import csv
+from math import cos, radians, sin
 from pathlib import Path
 import re
 import subprocess
@@ -12,6 +13,11 @@ PROJECT = Path(__file__).resolve().parents[1]
 HAND_INSTALLED = "BT1"
 BOARD_LANDS = "J3"
 EXCLUDE_FROM_ASSEMBLY = {HAND_INSTALLED, BOARD_LANDS}
+SOCKET_FOOTPRINT = "kbd:keyswitch_cherrymx_hotswap_1u"
+SOCKET_MPN = "CPG151101S11-16"
+# KiCad's bottom-side position CSV uses Y up. At 0° the center of the
+# two switch-pin reliefs is (+0.635, -3.810) from the switch stem.
+SOCKET_CENTER = (0.635, -3.810)
 
 
 def read_rows(path: Path, reference: str) -> dict[str, dict[str, str]]:
@@ -38,8 +44,9 @@ def ordering(ref: str) -> tuple[str, int]:
 def assembly_rows(board: Path, temporary: Path):
     bom, cpl = temporary / "bom.csv", temporary / "cpl.csv"
     subprocess.run(
-        ["kicad-cli", "sch", "export", "bom", "--fields", "Reference,Value,Footprint",
-         "--labels", "Designator,Comment,Footprint",
+        ["kicad-cli", "sch", "export", "bom",
+         "--fields", "Reference,Value,Footprint,MPN,LCSC Part #",
+         "--labels", "Designator,Comment,Footprint,MPN,LCSC Part #",
          "-o", str(bom), "Keyboard.kicad_sch"],
         cwd=board, check=True,
     )
@@ -58,7 +65,23 @@ def assembly_rows(board: Path, temporary: Path):
         raise ValueError(f"{board.name}: BOM-only {components - placed}, CPL-only {placed - components}")
     if any(positions[ref]["Side"] != "bottom" for ref in components):
         raise ValueError(f"{board.name}: SMT assembly must be bottom-only")
+    missing_parts = sorted(ref for ref in components if not full[ref]["MPN"])
+    if missing_parts:
+        raise ValueError(f"{board.name}: manufacturer numbers missing for {missing_parts}")
     return full, positions, sorted(components, key=ordering)
+
+
+def placement(ref: str, bom: dict[str, str], position: dict[str, str]):
+    x, y = position["PosX"], position["PosY"]
+    rotation = position["Rot"]
+    if bom["Footprint"] == SOCKET_FOOTPRINT:
+        if bom["MPN"] != SOCKET_MPN:
+            raise ValueError(f"{ref}: confirm the placement origin for {bom['MPN']}")
+        angle = radians(float(rotation))
+        dx, dy = SOCKET_CENTER
+        x = f"{float(x) + dx * cos(angle) - dy * sin(angle):.6f}"
+        y = f"{float(y) + dx * sin(angle) + dy * cos(angle):.6f}"
+    return ref, x, y, "Bottom", rotation
 
 
 def main() -> None:
@@ -71,20 +94,20 @@ def main() -> None:
     for side, (full, positions, components) in results.items():
         output = args.output / side
         output.mkdir(parents=True, exist_ok=True)
+        part_fields = ("Comment", "Footprint", "MPN", "LCSC Part #")
         write_rows(
-            output / "Full-BOM.csv", ("Designator", "Comment", "Footprint", "Assembly"),
-            ((ref, full[ref]["Comment"], full[ref]["Footprint"],
+            output / "Full-BOM.csv", ("Designator", *part_fields, "Assembly"),
+            ((ref, *(full[ref][field] for field in part_fields),
               "Hand-installed" if ref == HAND_INSTALLED else "PCB lands" if ref == BOARD_LANDS else "PCBA")
              for ref in sorted(full, key=ordering)),
         )
         write_rows(
-            output / "JLCPCB-BOM.csv", ("Comment", "Designator", "Footprint"),
-            ((full[ref]["Comment"], ref, full[ref]["Footprint"]) for ref in components),
+            output / "JLCPCB-BOM.csv", ("Designator", *part_fields),
+            ((ref, *(full[ref][field] for field in part_fields)) for ref in components),
         )
         write_rows(
             output / "JLCPCB-CPL.csv", ("Designator", "Mid X", "Mid Y", "Layer", "Rotation"),
-            ((ref, positions[ref]["PosX"], positions[ref]["PosY"], "Bottom", positions[ref]["Rot"])
-             for ref in components),
+            (placement(ref, full[ref], positions[ref]) for ref in components),
         )
         print(f"{side}: {len(full)} references, {len(components)} placements")
 

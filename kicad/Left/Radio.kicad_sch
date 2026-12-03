@@ -1753,6 +1753,8 @@
 (symbol (lib_id "RF_Module:MDBT50Q-1MV2") (at 104.14 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 3de7fc98-6a9a-44b0-bdaf-600566fbea52) (property "Reference" "U1" (at 95.25 107.95 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MDBT50Q-1MV2" (at 95.25 111.76 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "kbd:Raytac_MDBT50Q_Corne_4L" (at 104.14 111.76 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "MDBT50Q-1MV2" (at 104.14 111.76 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5118826" (at 104.14 111.76 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "51" (uuid cec2905b-6393-4094-bddd-94f581f840c2))(pin "53" (uuid 5299ced8-8290-481b-a3f8-191f58a44f5e))(pin "11" (uuid 5c2afe47-d5e7-4647-b9a0-7af59ee69f30))(pin "9" (uuid 2b416714-47a7-42ee-86d9-89b8853e54a6))(pin "20" (uuid 66fb21dc-710b-4001-9128-eb634a0028ab))(pin "21" (uuid e60e9c12-7e80-4b12-b6e3-284bcb5194f6))(pin "13" (uuid 535bfb49-2873-45cf-849b-c3ebad2478ae))(pin "10" (uuid 59dc3cb3-650d-4382-a711-cc5873830ac1))(pin "14" (uuid be221d43-f799-44ed-a18d-7db25982c3f6))(pin "12" (uuid 393c55ae-69dd-47cc-a728-d2de7753c4fb))(pin "52" (uuid 161e15ba-ca19-4334-aa27-1c090d28f29e))(pin "54" (uuid cfe4a9d1-0192-4281-98df-26a6c20539a0))(pin "34" (uuid 574edc08-91f9-4588-b481-8f4b19230bb9))(pin "35" (uuid 2c074be7-4e57-4513-8aea-8b6506225280))(pin "61" (uuid 50cc5974-bb2d-4ce8-8688-2bd5ff0ee0c8))(pin "50" (uuid ba2f0117-90be-4a40-8bf9-3ba718e3f0ff))(pin "60" (uuid 575bb033-95c9-4bf0-b7b9-a53f5972a0dd))(pin "56" (uuid 3791b5f7-6c6c-4faf-90ef-a2361c3f60d7))(pin "59" (uuid e9dd4fee-0775-45bc-9b0e-3bce4524aed0))(pin "57" (uuid 3f0c8879-c872-459c-8b4e-5342ce14e236))(pin "58" (uuid bf0b22be-e354-4877-81db-76c959a0ea78))(pin "25" (uuid 356bd2f4-2ef2-4be9-b461-c2631218c25b))(pin "3" (uuid 9dbe0156-80ad-4655-b85f-9ebd0aeaa111))(pin "4" (uuid ef93319e-fef1-463c-932d-409285d33af7))(pin "5" (uuid e1d48c3c-3413-4412-bb86-a00c85e77991))(pin "6" (uuid 47020961-2135-4a54-af55-d3727cf82aaa))(pin "7" (uuid 738cb80f-96cf-4e90-8b9d-87f28f5bbd5e))(pin "8" (uuid 0730f9e7-9ab1-4fe9-a9ca-d9d821fa3001))(pin "28" (uuid 166332c5-fcc4-45e8-97ce-46766aca8593))(pin "30" (uuid 19653ee5-c93b-4f21-99a2-4be3f8f5a279))(pin "1" (uuid f1ada55f-adaf-461d-a4bb-eefd8ea884b0))(pin "15" (uuid fe832484-9176-44b8-a248-109467132805))(pin "2" (uuid 2cafdcf8-49d3-4ed2-bc1f-0c9a9c5b823b))(pin "33" (uuid 2d28f0a6-d0a1-4e96-8471-7b29c72ee1e8))(pin "55" (uuid 77e117e4-cd15-494c-bf62-faa0532911e8))(pin "32" (uuid 8681ac2c-42fa-49c2-a87c-712df516d9b5))(pin "31" (uuid 8527194f-9c77-4b16-b105-6acd8afe0fd6))(pin "17" (uuid c2f80f38-a899-4e4c-bcb3-4af125221217))(pin "18" (uuid 873f9f85-1684-42b9-9aa7-ec519e063b8d))(pin "22" (uuid 8b037e0a-9463-4fa3-bcc2-408ba762998a))(pin "24" (uuid e6da2cc5-e38e-405a-9b2c-b6bac780755b))(pin "37" (uuid b5039305-8758-4a0f-918d-a3c965176282))(pin "36" (uuid b3d1ae56-ba00-4c4f-a5e3-20e42c61b133))(pin "39" (uuid 8770dde7-6e92-4796-93c0-a7e7135b0613))(pin "38" (uuid 4630db83-2173-4f44-83f5-a9d2af907caf))(pin "41" (uuid 03d8879f-c7a2-4600-b9f1-f26f78d2abb6))(pin "40" (uuid a210630c-0717-4145-a85b-427e8b35e70b))(pin "42" (uuid 952cd914-f1f0-424c-80f0-8fb9b39b674c))(pin "44" (uuid 609c3dd5-25cf-4515-9c73-c1ddcab81872))(pin "43" (uuid ace2f1e2-d691-453d-9483-4e426a6bd754))(pin "46" (uuid 95f3d520-b65d-464e-b336-20ce3b3d0dc2))(pin "45" (uuid 40936fa5-9533-4a87-80d2-d5d29d746539))(pin "48" (uuid b5c76689-ddb3-428c-9f9e-02767080a929))(pin "49" (uuid 52a0eb89-cc3c-447f-b139-9cdf91d4dd4f))(pin "19" (uuid ae638560-a7ab-4ce5-9601-90c19b03863e))(pin "16" (uuid a8c9e045-200d-4623-b96e-2b02d38e2c55))(pin "47" (uuid 640d4dd1-768b-42d2-941f-287917bc28b1))(pin "29" (uuid 091ec151-50c0-4a79-a9d6-8607745b55ea))(pin "27" (uuid b79a66c3-838d-430a-9e21-acab8e75d0d8))(pin "26" (uuid 198bc8d9-0529-4a96-8685-631bbf212c06))(pin "23" (uuid d10bbb97-97ce-4107-9c0e-f6b3e3768d14))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/1ad91182-11d8-41f3-93d7-52c60ea134fc" (reference "U1") (unit 1)))))
@@ -1851,8 +1853,10 @@
 (wire (pts (xy 104.14 48.26) (xy 109.22 48.26)) (stroke (width 0) (type default)) (uuid af430468-27c3-44ac-ba53-3ba9655bad1a))
 (global_label "SYS_VDDH" (shape passive) (at 109.22 48.26 0) (effects (font (size 1.03 1.03)) (justify left)) (uuid b9b9b52e-50c6-4376-b500-a4a0799e58d7))
 (symbol (lib_id "Device:C") (at 190.5 62.23 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 20cb69ed-e331-49db-af7b-5751c6876fe6) (property "Reference" "C3" (at 196.85 59.69 0) (effects (font (size 1.1 1.1)) (justify left)))
-(property "Value" "10u" (at 196.85 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
+(property "Value" "10u X7R 25V" (at 196.85 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 190.5 62.23 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "GRM21BZ71E106KE15L" (at 190.5 62.23 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C237493" (at 190.5 62.23 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid dd413183-9c6e-4c37-bc82-8f2acdf5866f))(pin "2" (uuid 90fe0e0e-37f9-41da-85cd-a1b90577f653))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/1ad91182-11d8-41f3-93d7-52c60ea134fc" (reference "C3") (unit 1)))))
@@ -1867,8 +1871,10 @@
    (pin "1" (uuid f5a327b1-0b61-4ba7-8513-12375d9da6a6))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/1ad91182-11d8-41f3-93d7-52c60ea134fc" (reference "#PWR010") (unit 1)))))
 (symbol (lib_id "Device:C") (at 228.6 62.23 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid bf3ab6ea-ff91-43b0-81cd-6700d3e6287c) (property "Reference" "C4" (at 234.95 59.69 0) (effects (font (size 1.1 1.1)) (justify left)))
-(property "Value" "10u" (at 234.95 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
+(property "Value" "10u X7R 25V" (at 234.95 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 228.6 62.23 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "GRM21BZ71E106KE15L" (at 228.6 62.23 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C237493" (at 228.6 62.23 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid efa61e0f-ead7-4d91-9ccd-663845cd79a3))(pin "2" (uuid cfea2de6-0565-4918-a5c4-8dfe509ca14c))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/1ad91182-11d8-41f3-93d7-52c60ea134fc" (reference "C4") (unit 1)))))
@@ -1916,8 +1922,9 @@
 (text "Enable internal LFRC with calibration in firmware." (exclude_from_sim no) (at 168.91 152.4 0) (effects (font (size 1.35 1.35)) (justify left bottom)) (uuid faf277a6-a49c-4820-b4ab-a878e86dcf73))
 (text "All key inputs use an internal pull-up and active-low sensing." (exclude_from_sim no) (at 16.51 181.61 0) (effects (font (size 1.35 1.35)) (justify left bottom)) (uuid 84e6ef40-2e67-46f4-86d9-49b43d52e748))
 (symbol (lib_id "Device:C") (at 160.02 62.23 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 653e6bee-bf3a-4f48-aba0-026aa673e087) (property "Reference" "C5" (at 166.37 59.69 0) (effects (font (size 1.1 1.1)) (justify left)))
-(property "Value" "4.7u 10V" (at 166.37 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
+(property "Value" "4.7u X7R 25V" (at 166.37 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 160.02 62.23 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "GRM21BR71E475KA73L" (at 160.02 62.23 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid f120b0b5-8e23-496f-884f-d17ba3ae23b0))(pin "2" (uuid a10ac9e7-1e8c-4698-874c-ad98dd4fc139))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/1ad91182-11d8-41f3-93d7-52c60ea134fc" (reference "C5") (unit 1)))))

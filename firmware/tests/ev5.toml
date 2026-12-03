@@ -10,11 +10,32 @@ steps = [
 expect = [["LShift"], ["LShift", "Y"], ["LShift"], []]
 
 [[test]]
+name = "shift_released_before_right_key"
+steps = [
+  { press = [2, 0] },
+  { press = [0, 6] },
+  { release = [2, 0] },
+  { release = [0, 6] },
+]
+expect = [["LShift"], ["LShift", "Y"], ["Y"], []]
+
+[[test]]
 name = "left_thumb_numbers_then_base"
 steps = [
   { press = [3, 4] },
   { tap = { pos = [0, 7], duration = 50 } },
   { release = [3, 4] },
+  { tap = { pos = [0, 7], duration = 50 } },
+]
+expect = [["Kc7"], [], ["U"], []]
+
+[[test]]
+name = "number_released_after_layer_key"
+steps = [
+  { press = [3, 4] },
+  { press = [0, 7] },
+  { release = [3, 4] },
+  { release = [0, 7] },
   { tap = { pos = [0, 7], duration = 50 } },
 ]
 expect = [["Kc7"], [], ["U"], []]

@@ -25,6 +25,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check both board projects
         run: /usr/bin/python3 kicad/tools/check-design.py kicad-reports
+      - name: Check both assembly exports
+        run: /usr/bin/python3 kicad/tools/export-pcba.py "$RUNNER_TEMP/borne-pcba"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

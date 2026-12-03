@@ -61,17 +61,22 @@ def verify_netlist(path, side):
                 or signal[module_pad] != firmware[key] or (key, "2") not in nets["GND"]):
             raise ValueError(f"{side}: {key} GPIO or GND differs from the firmware map")
     required = {
-        "AA_RAW": {("BT1", "1"), ("U3", "6"), ("L1", "1"), ("SW23", "1")},
+        "AA_RAW": {("BT1", "1"), ("U3", "6"), ("L1", "1"), ("SW23", "1"), ("C1", "1")},
         "BOOST_EN": {("SW23", "2"), ("U3", "3"), ("R9", "1")},
-        "AA_3V3": {("U3", "5"), ("U2", "6"), ("C7", "1")},
+        "Net-(U3-SW)": {("U3", "1"), ("L1", "2")},
+        "AA_3V3": {("U3", "5"), ("U2", "6"), ("C2", "1"), ("C7", "1")},
         "HOST_5V": {("J2", "A4"), ("J2", "A9"), ("J2", "B4"), ("J2", "B9"),
-                    ("U2", "3"), ("U1", "32")},
-        "SYS_VDDH": {("U2", "2"), ("U2", "7"), ("U1", "30")},
-        "GND": {("BT1", "2"), ("J3", "4"), ("U2", "1"), ("U3", "2")},
+                    ("U2", "3"), ("U1", "32"), ("C5", "1"), ("C6", "1")},
+        "SYS_VDDH": {("U2", "2"), ("U2", "7"), ("U1", "30"), ("C3", "1")},
+        "GND": {("BT1", "2"), ("J3", "4"), ("U2", "1"), ("U3", "2"),
+                ("D1", "3"), ("D1", "8"), *(("C" + str(i), "2") for i in range(1, 8))},
         "/Radio and debug/VREF": {("J3", "1"), ("U1", "28"), ("C4", "1")},
         "/Radio and debug/SWDIO": {("J3", "2"), ("U1", "51")},
         "/Radio and debug/SWDCLK": {("J3", "3"), ("U1", "53")},
     }
+    for signal, (a, b, diode, resistor, module) in USB_PORTS.items():
+        required[f"/Inner USB-C/PORT_{signal}"] = {("J2", a), ("J2", b), ("D1", diode), (resistor, "1")}
+        required[f"USB_{signal}"] = {(resistor, "2"), ("U1", module)}
     for net, pads in required.items():
         if not pads <= nets[net].keys():
             raise ValueError(f"{side}: missing {sorted(pads - nets[net].keys())} on {net}")
