@@ -1756,8 +1756,10 @@
 (text "Inward-facing USB-C | PC data and power" (exclude_from_sim no) (at 16.51 20.32 0) (effects (font (size 2.55 2.55)) (justify left bottom)) (uuid 27519d12-c4da-4b00-a981-6a14d04c3fe7))
 (text "J2 opens toward the inner edge below the battery holder." (exclude_from_sim no) (at 16.51 29.21 0) (effects (font (size 1.35 1.35)) (justify left bottom)) (uuid 7e8c086d-0470-4a38-a34a-ad32c6f710b5))
 (symbol (lib_id "Connector:USB_C_Receptacle_USB2.0_16P") (at 39.37 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid da9e60ea-9793-4d05-b73a-10181fab4b47) (property "Reference" "J2" (at 25.4 58.42 0) (effects (font (size 1.1 1.1)) (justify left)))
-(property "Value" "USB4105-15-A" (at 25.4 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
+(property "Value" "USB4105-GF-A" (at 25.4 62.23 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "kbd:USB4105_16P_Corne" (at 39.37 86.36 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "USB4105-GF-A" (at 39.37 86.36 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C3020560" (at 39.37 86.36 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "S1" (uuid cb074a7e-ef9e-4d78-80a9-45c688fd1904))(pin "A1" (uuid 5aff2b5c-0ba0-48e9-ae43-e11ca2de8b9f))(pin "A12" (uuid 1e45ff90-a343-4135-b312-2c779ac65eea))(pin "B1" (uuid 3cb56776-6870-4aba-8a31-9506af8d14a9))(pin "B12" (uuid 9961054a-f596-43c3-acd0-e05a35fc069c))(pin "A4" (uuid f5178291-725e-486e-a75e-87c2ae77efc7))(pin "A9" (uuid ae8afee0-0a66-45ff-8b23-ad207916eb03))(pin "B4" (uuid 1e432b03-b007-4281-9cc4-0751c0fadf8f))(pin "B9" (uuid a46a981b-1021-4657-88bc-3d441304864b))(pin "A5" (uuid 19473e78-1f07-47da-9710-030e3eabd5c2))(pin "B5" (uuid 31bac3f4-7959-4ea4-bbca-f8263521c259))(pin "A7" (uuid 73bcf689-8803-4d1f-8228-b48643d45ac5))(pin "B7" (uuid 98b184da-16bd-4c9e-94ea-fcc1cca0bdc2))(pin "A6" (uuid a68e4d05-9430-4680-b24d-e0a93dae07c3))(pin "B6" (uuid 2ac3c754-8545-47a6-ab45-e557b6510e73))(pin "A8" (uuid d7cd3c69-dcd2-44f7-acd8-c3e4a6bccac8))(pin "B8" (uuid 4f6fa79d-886b-48cd-b5ab-1a441ffcc2f2))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/99677709-8a20-4b53-86ba-474db335958a" (reference "J2") (unit 1)))))
@@ -1803,6 +1805,7 @@
 (symbol (lib_id "Device:R") (at 86.36 115.57 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid cd19d6df-d76b-4d4c-ba3c-6737119e9c36) (property "Reference" "R3" (at 92.71 113.03 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "5.1k 1%" (at 92.71 115.57 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 86.36 115.57 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "RC0603FR-075K1L" (at 86.36 115.57 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid bece46fc-d922-4e3a-ba81-1cd29f9743a6))(pin "2" (uuid 192d0030-9c0d-4a9c-9398-82541e7b32a9))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/99677709-8a20-4b53-86ba-474db335958a" (reference "R3") (unit 1)))))
@@ -1819,6 +1822,7 @@
 (symbol (lib_id "Device:R") (at 111.76 115.57 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid f5f7dc1a-363d-4e01-8c66-22b29b3f914d) (property "Reference" "R4" (at 118.11 113.03 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "5.1k 1%" (at 118.11 115.57 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 111.76 115.57 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "RC0603FR-075K1L" (at 111.76 115.57 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid af8c8392-9d93-49a7-8ad1-e5e4d604929a))(pin "2" (uuid 060db637-dab9-430a-922f-7c54ed61e091))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/99677709-8a20-4b53-86ba-474db335958a" (reference "R4") (unit 1)))))
@@ -1835,6 +1839,7 @@
 (symbol (lib_id "Device:R") (at 163.83 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid a8487c5a-6743-4016-b22b-dd7b50225b77) (property "Reference" "R5" (at 170.18 73.66 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "27R" (at 170.18 76.2 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 163.83 76.2 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "RC0603FR-0727RL" (at 163.83 76.2 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 62ea139b-58d4-4d28-836c-f1c172f75f75))(pin "2" (uuid 557f4f37-c32c-496f-aa2b-16a0be9a5abb))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/99677709-8a20-4b53-86ba-474db335958a" (reference "R5") (unit 1)))))
@@ -1847,6 +1852,7 @@
 (symbol (lib_id "Device:R") (at 215.9 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 3b9182b9-01eb-4c0d-8a7e-816bf0477a79) (property "Reference" "R6" (at 222.25 73.66 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "27R" (at 222.25 76.2 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 215.9 76.2 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "RC0603FR-0727RL" (at 215.9 76.2 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 25e94779-0310-4de1-9839-a726354eb163))(pin "2" (uuid 48b43081-7903-467e-98e7-e364a1187a9a))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/99677709-8a20-4b53-86ba-474db335958a" (reference "R6") (unit 1)))))
@@ -1860,6 +1866,8 @@
 (symbol (lib_id "Power_Protection:TPD4EUSB30") (at 195.58 125.73 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 22ed6dc5-5faa-4da8-94c9-24ff128c6a44) (property "Reference" "D1" (at 186.69 107.95 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "TPD4E05U06DQAR" (at 186.69 111.76 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm" (at 195.58 125.73 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "TPD4E05U06DQAR" (at 195.58 125.73 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf" (at 195.58 125.73 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "10" (uuid cdd70997-7b7a-4e9b-9f5f-25f8213378a1))(pin "1" (uuid d004961e-cdbf-43a7-a662-4e9a3be1e572))(pin "2" (uuid e47208d5-11b3-4aa5-9be4-d33f7782fe19))(pin "9" (uuid 5ac9f0ef-55ce-42be-8307-5fcaa69fcd9c))(pin "3" (uuid 44351616-758b-4ce7-b3b8-ae1f8b8dfe6f))(pin "8" (uuid f094f421-4f36-422d-aab2-bb13a9c6ed5d))(pin "7" (uuid 87e0ad85-53c3-4941-809d-da71699126c7))(pin "4" (uuid 81531644-ee86-49ee-8085-9d8a3dd1e142))(pin "5" (uuid 002c3167-77d0-4d7d-b9dc-5c717c8581bc))(pin "6" (uuid d129bdc7-4de5-429f-a7e9-0fa90c5ad89e))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/99677709-8a20-4b53-86ba-474db335958a" (reference "D1") (unit 1)))))

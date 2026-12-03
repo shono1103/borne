@@ -261,6 +261,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 35.56 57.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 3ea93e52-4805-4bc9-85fb-a8ca101a5c10) (property "Reference" "SW19" (at 31.75 49.53 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 31.75 66.04 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 35.56 57.15 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 35.56 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 35.56 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid ca83e163-0e42-4f5d-aff9-bc81b3278825))(pin "2" (uuid 13515960-8840-432f-aa2b-64f34abfe0f9))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW19") (unit 1)))))
@@ -277,6 +279,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 72.39 57.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 2942358c-24e7-4353-b85c-10c687957d22) (property "Reference" "SW18" (at 68.58 49.53 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 68.58 66.04 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 72.39 57.15 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 72.39 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 72.39 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 4c3271da-d295-4cb5-829e-6109b2b1ea5d))(pin "2" (uuid 751ee268-29c4-4fb9-a992-adc1d66b3db7))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW18") (unit 1)))))
@@ -293,6 +297,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 109.22 57.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 6554aee6-a788-4fcf-864e-15f6893d065a) (property "Reference" "SW13" (at 105.41 49.53 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 105.41 66.04 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 109.22 57.15 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 109.22 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 109.22 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 98d0c66f-20fc-4dac-a4f8-ae2ece8ca1e7))(pin "2" (uuid eb7fac78-4733-492a-bb58-9b9844c54845))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW13") (unit 1)))))
@@ -309,6 +315,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 146.05 57.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 968fed99-a556-46fa-aa69-60303cdb176a) (property "Reference" "SW12" (at 142.24 49.53 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 142.24 66.04 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 146.05 57.15 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 146.05 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 146.05 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 1fb901a1-51a5-4040-ad0a-68b25f62d7d2))(pin "2" (uuid 07802648-88b5-4613-8758-f4885d437376))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW12") (unit 1)))))
@@ -325,6 +333,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 182.88 57.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 842482ad-e23d-471a-9802-feeccf81e747) (property "Reference" "SW5" (at 179.07 49.53 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 179.07 66.04 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 182.88 57.15 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 182.88 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 182.88 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 8c19c443-7623-41c8-87f2-e2b4eebd86d2))(pin "2" (uuid 5fdf15b6-8846-4745-9fa3-6c7d5e26a463))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW5") (unit 1)))))
@@ -341,6 +351,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 219.71 57.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 33395e94-e95c-4872-a311-28972d829d95) (property "Reference" "SW4" (at 215.9 49.53 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 215.9 66.04 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 219.71 57.15 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 219.71 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 219.71 57.15 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 7572160b-ec11-4077-886f-f0c3d64a2194))(pin "2" (uuid d91e4574-dbf5-44a6-9580-d1fc975928aa))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW4") (unit 1)))))
@@ -357,6 +369,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 35.56 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 06282a23-c007-4677-b173-c908be3b5adf) (property "Reference" "SW20" (at 31.75 80.01 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 31.75 96.52 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 35.56 87.63 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 35.56 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 35.56 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 41663eee-02f9-4bbf-9040-55f76a44a544))(pin "2" (uuid 68cb5061-acf2-4fa1-a838-7e7075999222))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW20") (unit 1)))))
@@ -373,6 +387,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 72.39 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 6cc85ba3-2829-4689-b913-67ac591a4658) (property "Reference" "SW17" (at 68.58 80.01 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 68.58 96.52 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 72.39 87.63 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 72.39 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 72.39 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 0f6ceb0a-3444-4ebd-8428-bb431d1d524a))(pin "2" (uuid 239c39ed-0b95-4490-89e0-35b82671f96c))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW17") (unit 1)))))
@@ -389,6 +405,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 109.22 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 491c675e-d32f-48ac-8ac2-f4a17e09c73b) (property "Reference" "SW14" (at 105.41 80.01 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 105.41 96.52 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 109.22 87.63 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 109.22 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 109.22 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid f6bd57d2-ec9f-43a3-83bd-0008574765e9))(pin "2" (uuid 01d76212-ea35-4706-9fe0-256e202c1c8d))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW14") (unit 1)))))
@@ -405,6 +423,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 146.05 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid db028fd2-71a6-4284-a03c-b9a835b1f63a) (property "Reference" "SW11" (at 142.24 80.01 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 142.24 96.52 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 146.05 87.63 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 146.05 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 146.05 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid d09024e7-d5cf-46c8-bae2-dd8ea056e9ba))(pin "2" (uuid 45185771-ee8d-47ef-9a1e-086fb73dfbf4))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW11") (unit 1)))))
@@ -421,6 +441,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 182.88 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 7d39eae6-c628-43dc-9fe7-8fc8c3c53a59) (property "Reference" "SW6" (at 179.07 80.01 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 179.07 96.52 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 182.88 87.63 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 182.88 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 182.88 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid c22708fb-d193-49e1-96f8-acedfc71c395))(pin "2" (uuid 44280ef9-35d2-4968-a767-471cde214fcd))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW6") (unit 1)))))
@@ -437,6 +459,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 219.71 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid fa621ef2-1c69-4a40-a415-dd402564770a) (property "Reference" "SW3" (at 215.9 80.01 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 215.9 96.52 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 219.71 87.63 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 219.71 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 219.71 87.63 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 68b1519a-6a33-4857-9022-b050be433501))(pin "2" (uuid 1589efce-9dd2-4018-ac42-8ab67a4dc167))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW3") (unit 1)))))
@@ -453,6 +477,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 35.56 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 118836c6-3083-41bf-bac3-86ba03709cb3) (property "Reference" "SW21" (at 31.75 110.49 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 31.75 127 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 35.56 118.11 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 35.56 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 35.56 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 174cf0da-ef93-40e5-976d-b556bc697128))(pin "2" (uuid 8b57a817-0d2c-4ceb-9931-c0366d6dcd2d))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW21") (unit 1)))))
@@ -469,6 +495,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 72.39 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid be8a0825-65ec-4c87-8fbc-419c29743823) (property "Reference" "SW16" (at 68.58 110.49 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 68.58 127 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 72.39 118.11 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 72.39 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 72.39 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid c16e2ef2-cf3f-454a-a3ae-a5bb15cdc1ed))(pin "2" (uuid 0cb93e5f-20af-4de2-80ad-af6a7dd7839b))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW16") (unit 1)))))
@@ -485,6 +513,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 109.22 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 478d1569-6911-402f-bbaf-4b130fd04373) (property "Reference" "SW15" (at 105.41 110.49 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 105.41 127 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 109.22 118.11 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 109.22 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 109.22 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid d2dbdde6-581c-4627-8897-259fc1c09050))(pin "2" (uuid 0e07261f-92ea-4a3b-8b2d-a0a7de6fd7f4))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW15") (unit 1)))))
@@ -501,6 +531,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 146.05 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid d93840ca-6891-4af9-8768-ae879225caf3) (property "Reference" "SW10" (at 142.24 110.49 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 142.24 127 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 146.05 118.11 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 146.05 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 146.05 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid dc8bffbb-281e-4f1b-ae48-d1ef73750ece))(pin "2" (uuid 69dd3c7a-66bf-46a6-807a-715727ea41f2))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW10") (unit 1)))))
@@ -517,6 +549,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 182.88 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid d9010c33-afb4-4449-b373-960a83c2a91b) (property "Reference" "SW7" (at 179.07 110.49 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 179.07 127 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 182.88 118.11 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 182.88 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 182.88 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 7682ffe4-7ad0-4d25-9d2e-e3acd27dda04))(pin "2" (uuid 5b61f019-da66-4bd7-aed9-8eb54b0bed4b))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW7") (unit 1)))))
@@ -533,6 +567,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 219.71 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 54060cb3-a486-4bf5-8dc3-6ea5ce3752d6) (property "Reference" "SW2" (at 215.9 110.49 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 215.9 127 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 219.71 118.11 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 219.71 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 219.71 118.11 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 07b4686a-1ba5-4374-b272-565426822285))(pin "2" (uuid 58ba73dc-c12f-41f3-b437-f92790458ece))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW2") (unit 1)))))
@@ -549,6 +585,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 146.05 148.59 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid f6fcf042-ffe1-4cf3-8ec8-4bbab9053856) (property "Reference" "SW9" (at 142.24 140.97 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 142.24 157.48 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 146.05 148.59 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 146.05 148.59 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 146.05 148.59 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 562ca533-8baa-46ee-bef6-eded396437f9))(pin "2" (uuid 2477585e-fd9b-4ea4-899c-e9e3d6b4e9b6))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW9") (unit 1)))))
@@ -565,6 +603,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 182.88 148.59 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 105263d5-1705-4a3c-a286-5fec7ae17af3) (property "Reference" "SW8" (at 179.07 140.97 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 179.07 157.48 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 182.88 148.59 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 182.88 148.59 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 182.88 148.59 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid bdddd9ad-45bd-4ca1-90dc-a8b98b86a6f6))(pin "2" (uuid e2fc7137-a43e-40ad-b13a-a285cdaa21bc))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW8") (unit 1)))))
@@ -581,6 +621,8 @@
 (symbol (lib_id "Switch:SW_Push") (at 219.71 148.59 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid f6b1430f-eeec-4c63-824d-4abeb1fdc6db) (property "Reference" "SW1" (at 215.9 140.97 0) (effects (font (size 1.1 1.1)) (justify left)))
 (property "Value" "MX hotswap" (at 215.9 157.48 0) (effects (font (size 1.1 1.1)) (justify left) (hide yes)))
 (property "Footprint" "kbd:keyswitch_cherrymx_hotswap_1u" (at 219.71 148.59 0) (effects (font (size 1.1 1.1))  (hide yes)))
+(property "MPN" "CPG151101S11-16" (at 219.71 148.59 0) (effects (font (size 1.1 1.1)) (hide yes)))
+(property "LCSC Part #" "C5156480" (at 219.71 148.59 0) (effects (font (size 1.1 1.1)) (hide yes)))
 
    (pin "1" (uuid 5d2c2008-7d1e-4013-b351-845cd796e3a4))(pin "2" (uuid bfce24e3-1fa4-49a6-8ed8-9d10fd096233))
    (instances (project "Keyboard" (path "/3095a02c-3b37-412d-b644-7bdaa0d01d60/fffd00d0-c924-44a3-9208-c9742991b73f" (reference "SW1") (unit 1)))))
