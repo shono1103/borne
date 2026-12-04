@@ -36,3 +36,38 @@ steps = [
   { tap = { pos = [3, 6], duration = 50 } },
 ]
 expect = [["Space"], [], ["Enter"], []]
+
+[[test]]
+name = "left_shift_releases_before_right_key"
+steps = [
+  { press = [2, 0] },
+  { press = [0, 6] },
+  { release = [2, 0] },
+  { release = [0, 6] },
+]
+expect = [["LShift"], ["LShift", "Y"], ["Y"], []]
+
+[[test]]
+name = "layer_key_releases_before_activated_key"
+steps = [
+  { press = [3, 4] },
+  { press = [0, 7] },
+  { release = [3, 4] },
+  { release = [0, 7] },
+  { tap = { pos = [0, 7], duration = 30 } },
+]
+expect = [["Kc7"], [], ["U"], []]
+
+[[test]]
+name = "rapid_alternation_with_overlapping_keys"
+steps = [
+  { press = [1, 1] },
+  { press = [1, 7] },
+  { release = [1, 1] },
+  { press = [1, 1] },
+  { release = [1, 7] },
+  { press = [1, 7] },
+  { release = [1, 1] },
+  { release = [1, 7] },
+]
+expect = [["A"], ["A", "J"], ["J"], ["A", "J"], ["A"], ["A", "J"], ["J"], []]
